@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="theme-color" content="#f6f5e8">
+  <meta name="description" content="Una carta de cumpleaños para María, entre nenúfares y destellos dorados.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:title" content="Para María · Una carta de cumpleaños">
+  <meta property="og:description" content="Un sobre sellado y una sorpresa de cumpleaños para vos.">
+  <meta property="og:url" content="https://carlitos0111.github.io/cumple-maria/">
+  <meta property="og:image" content="https://carlitos0111.github.io/cumple-maria/assets/compartir.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Un sobre verde con un sello de lacre con la letra M y nenúfares blancos.">
+  <title>Para María · Una carta de cumpleaños</title>
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./script.js" defer></script>
+  <noscript>
+    <style>#reading[hidden] { display: block !important; } #invitation, #reopen { display: none; }</style>
+  </noscript>
+</head>
+<body>
+  <audio id="background-music" src="./assets/music/friends.mp3" preload="auto" loop hidden></audio>
+  <p class="music-status" id="music-status" role="status"></p>
+
+  <main>
+    <section class="invitation" id="invitation" aria-labelledby="invitation-title">
+      <div class="garden-scene" aria-hidden="true">
+        <img class="garden garden-left" src="./assets/garden-left.svg" alt="" width="420" height="610">
+        <img class="garden garden-right" src="./assets/garden-right.svg" alt="" width="420" height="610">
+        <img class="butterfly butterfly-left" src="./assets/butterfly.svg" alt="" width="60" height="42">
+        <img class="butterfly butterfly-right" src="./assets/butterfly.svg" alt="" width="60" height="42">
+        <div class="fireflies">
+          <i style="--x: 13%; --y: 43%; --delay: -.4s"></i><i style="--x: 21%; --y: 28%; --delay: -2s"></i>
+          <i style="--x: 19%; --y: 65%; --delay: -4s"></i><i style="--x: 27%; --y: 55%; --delay: -2.8s"></i>
+          <i style="--x: 35%; --y: 17%; --delay: -4.4s"></i><i style="--x: 73%; --y: 16%; --delay: -1.7s"></i>
+          <i style="--x: 78%; --y: 42%; --delay: -3s"></i><i style="--x: 85%; --y: 30%; --delay: -.7s"></i>
+          <i style="--x: 88%; --y: 58%; --delay: -3.9s"></i><i style="--x: 75%; --y: 74%; --delay: -1.2s"></i>
+          <i style="--x: 29%; --y: 83%; --delay: -2.5s"></i><i style="--x: 89%; --y: 77%; --delay: -4.2s"></i>
+        </div>
+      </div>
+
+      <div class="page-frame" aria-hidden="true">
+        <i></i><i></i><i></i><i></i>
+      </div>
+
+      <button class="music-toggle" id="music-toggle" type="button" aria-label="Reproducir música de fondo" title="Reproducir música de fondo" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <g class="music-glyph">
+            <g transform="translate(-.05 .76)">
+              <path d="M9 16V6l11-2v10M9 9l11-2" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+              <ellipse cx="6.4" cy="16.8" rx="3.2" ry="2.4" transform="rotate(-19 6.4 16.8)" fill="currentColor"/>
+              <ellipse cx="17.4" cy="14.8" rx="3.2" ry="2.4" transform="rotate(-19 17.4 14.8)" fill="currentColor"/>
+            </g>
+            <path class="music-off" d="m4 4 16 16" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"/>
+          </g>
+        </svg>
+      </button>
+
+      <div class="invitation-content">
+        <img class="invitation-mark" src="./assets/flower-mark.svg" alt="" width="148" height="56">
+        <h1 id="invitation-title">Para María, <span>en un día muy especial...</span></h1>
+
+        <div class="envelope">
+          <div class="envelope-back" aria-hidden="true"></div>
+          <div class="envelope-note" aria-hidden="true">
+            <img src="./assets/flower-mark.svg" alt="" width="96" height="36">
+          </div>
+          <svg class="envelope-front" viewBox="0 0 520 300" preserveAspectRatio="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="side-paper" x2=".9" y2="1">
+                <stop stop-color="#dcebbd"/><stop offset=".64" stop-color="#bdd69d"/><stop offset="1" stop-color="#a8c69f"/>
+              </linearGradient>
+              <linearGradient id="bottom-paper" x2="0" y2="1">
+                <stop stop-color="#d7e9b6"/><stop offset="1" stop-color="#afce97"/>
+              </linearGradient>
+              <path id="envelope-pocket-shape" d="M1 7 264 171 519 7V292Q519 299 512 299H8Q1 299 1 292Z"/>
+              <clipPath id="envelope-pocket-clip"><use href="#envelope-pocket-shape"/></clipPath>
+              <rect id="envelope-gold-trim" x="12" y="12" width="496" height="276" rx="4" fill="none" stroke="#b68f49" stroke-opacity=".88"/>
+            </defs>
+            <use href="#envelope-pocket-shape" fill="url(#side-paper)"/>
+            <path fill="url(#bottom-paper)" stroke="#8da371" stroke-width="1.15" d="M2 295 239 137q21-14 42 0l237 158q-1 4-7 4H9q-6 0-7-4Z"/>
+            <use class="envelope-front-trim" href="#envelope-gold-trim"/>
+            <path d="M19 277 245 128m30 0 226 149M20 281h480" stroke="#fff4cc" stroke-opacity=".64" fill="none"/>
+            <path d="M22 267v12h16m444 0h16v-12M228 280h22l10-5 10 5h22" fill="none" stroke="#a48649"/>
+            <path fill="#a48649" d="m260 270 3 4-3 4-3-4Z"/>
+          </svg>
+          <svg class="envelope-rear-trim" viewBox="0 0 520 300" preserveAspectRatio="none" aria-hidden="true">
+            <use href="#envelope-gold-trim"/>
+          </svg>
+          <svg class="envelope-flap" viewBox="0 0 520 300" preserveAspectRatio="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="flap-paper" x1=".16" y1="0" x2=".72" y2="1">
+                <stop stop-color="#e8f3d6"/><stop offset=".63" stop-color="#c5e1a5"/><stop offset="1" stop-color="#b6d298"/>
+              </linearGradient>
+            </defs>
+            <path d="M1 8Q1 1 9 1h502q8 0 8 7L279 168q-19 13-38 0Z" fill="url(#flap-paper)" stroke="#90a66c"/>
+            <path d="M18 13h484L273 159q-13 9-26 0Z" fill="none" stroke="#ad8a4b"/>
+            <path d="M37 20h446L268 152q-8 5-16 0Z" fill="none" stroke="#fff4cf" stroke-opacity=".84"/>
+            <path d="M76 36c20 2 26 13 25 23-8-15-28-12-27-20 4 10-3 14-1 19m32 1c10 1 17 7 21 16-12-10-21-6-21-16m339-23c-20 2-26 13-25 23 8-15 28-12 27-20-4 10 3 14 1 19m-32 1c-10 1-17 7-21 16 12-10 21-6 21-16" fill="none" stroke="#ad8a4b" stroke-width="1.2" stroke-linecap="round"/>
+          </svg>
+          <div class="envelope-grain" aria-hidden="true"></div>
+          <div class="opening-sparks" id="opening-sparks" aria-hidden="true"></div>
+          <button class="seal" id="open-letter" type="button" aria-label="Abrir la carta" aria-describedby="opening-hint" aria-controls="reading" aria-expanded="false">
+            <svg viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+              <defs>
+                <radialGradient id="wax" cx=".33" cy=".25" r=".77">
+                  <stop stop-color="#7e925c"/><stop offset=".6" stop-color="#576f4a"/><stop offset="1" stop-color="#3e583b"/>
+                </radialGradient>
+                <linearGradient id="wax-rim" x2=".7" y2="1">
+                  <stop stop-color="#d2d5a0"/><stop offset=".46" stop-color="#829563"/><stop offset="1" stop-color="#314b33"/>
+                </linearGradient>
+              </defs>
+              <path d="M46 4c8-2 13 3 20 3 9 0 10 7 17 12 6 5 10 11 9 19 0 7 6 13 4 21-1 6-9 11-10 18-3 10-13 9-19 15-7 7-14 2-22 3-7 1-11-4-17-5-8-1-12-8-16-13-6-6-3-14-6-21-4-8-1-15 2-21 4-6 5-13 11-18 7-4 12-9 19-10Z" fill="url(#wax)" stroke="#415738" stroke-width="2"/>
+              <circle cx="50" cy="50" r="37" fill="#465e40" fill-opacity=".29" stroke="url(#wax-rim)" stroke-width="4"/>
+              <circle cx="50" cy="50" r="31" fill="none" stroke="#d9d6a7" stroke-opacity=".72"/>
+              <path d="M27 55c-1-4-1-8 0-12m46 12c1-4 1-8 0-12M40 71q10 3 20 0" fill="none" stroke="#e9d6a1" stroke-linecap="round"/>
+              <path fill="#e9d6a1" d="m50 23 2 4-2 3-2-3Z"/>
+            </svg>
+            <span aria-hidden="true">M</span>
+          </button>
+        </div>
+
+        <p id="opening-hint" class="opening-hint"><span aria-hidden="true">✦</span> Tocá el sello para abrir tu carta <span aria-hidden="true">✦</span></p>
+      </div>
+    </section>
+
+    <div class="reading" id="reading" hidden>
+      <div class="reading-layout">
+        <article class="letter" aria-labelledby="letter-title">
+          <div class="page-frame letter-frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+          <header class="letter-header">
+            <img src="./assets/flower-mark.svg" alt="" width="148" height="56">
+            <h1 id="letter-title" tabindex="-1">Para María</h1>
+          </header>
+          <div class="letter-body">
+            <p>El día de hoy se celebra un día muy especial en el que cumple años mi amiga María, una chica muy buena, talentosa, alegre, divertida, pero un poco idiota a veces.</p>
+            <p>Quería agradecerte por todo este tiempo de amistad, en el que pasamos muchas cosas, reímos y lloramos; agradecerte por tu paciencia y disposición, por estar en mis buenos y malos momentos.</p>
+            <p>Desearte que pases un muy feliz día, lleno de alegrías, metas y sueños cumplidos. Decirte que, siempre que necesites un amigo para lo que sea, estaré para apoyarte cuantas veces sean necesarias.</p>
+            <p>Con mucho cariño te dejo este mensaje.</p>
+            <p class="signature">Carlitos</p>
+          </div>
+          <img class="letter-vignette" src="./assets/desk.svg" alt="" width="266" height="132">
+        </article>
+        <section class="celebration" id="celebration" aria-labelledby="celebration-title">
+          <div class="celebration-art" aria-hidden="true">
+            <img class="celebration-flower flower-left" src="./assets/garden-left.svg" alt="" width="420" height="610">
+            <img class="celebration-flower flower-right" src="./assets/garden-right.svg" alt="" width="420" height="610">
+            <img class="butterfly celebration-butterfly flutter-one" src="./assets/butterfly.svg" alt="" width="60" height="42">
+            <img class="butterfly celebration-butterfly flutter-two" src="./assets/butterfly.svg" alt="" width="60" height="42">
+            <div class="fireflies">
+              <i style="--x: 18%; --y: 38%; --delay: -1s"></i><i style="--x: 26%; --y: 54%; --delay: -3s"></i>
+              <i style="--x: 40%; --y: 20%; --delay: -4s"></i><i style="--x: 63%; --y: 16%; --delay: -.7s"></i>
+              <i style="--x: 76%; --y: 55%; --delay: -2.6s"></i><i style="--x: 84%; --y: 34%; --delay: -4s"></i>
+            </div>
+          </div>
+          <div class="celebration-content">
+            <img src="./assets/flower-mark.svg" alt="" width="148" height="56">
+            <h2 id="celebration-title">¡Feliz cumpleaños, María!</h2>
+            <button class="reopen" id="reopen" type="button">Volver a abrir la carta</button>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

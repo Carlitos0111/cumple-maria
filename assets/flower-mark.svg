@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 148 56">
+  <defs><linearGradient id="green" x2=".6" y2="1"><stop stop-color="#f3f3da"/><stop offset="1" stop-color="#b2c28e"/></linearGradient></defs>
+  <g fill="none" stroke="#a68b50" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M72 42C56 33 37 44 19 34m57 8c16-9 35 2 53-8M60 39c-12 2-24-4-28-13 11 1 21 3 28 13Zm28 0c12 2 24-4 28-13-11 1-21 3-28 13Z"/>
+    <path d="M74 40c-21 3-39-2-48-17 23 0 37 7 48 17Zm0 0c21 3 39-2 48-17-23 0-37 7-48 17Z" fill="url(#green)" stroke="#87996b"/>
+    <path d="M74 40c-18 2-30-8-36-24 18 4 29 12 36 24Zm0 0c18 2 30-8 36-24-18 4-29 12-36 24Z" fill="#f9f5de"/>
+    <path d="M74 40C57 31 54 20 56 11c13 6 19 18 18 29Zm0 0c17-9 20-20 18-29-13 6-19 18-18 29Z" fill="#f5f4da"/>
+    <path d="M74 39c-10-10-8-21 0-32 8 11 10 22 0 32Z" fill="#faf8e4"/>
+    <path d="M74 38q-10-4-15-11m15 11q10-4 15-11M74 35V15m-5 30 5 3 5-3M4 35h12m116 0h12"/>
+  </g>
+  <g fill="#b0965a"><path d="m74 0 1.2 2.3L78 3.5l-2.8 1.1L74 7l-1.2-2.4L70 3.5l2.8-1.2ZM16 32l3 3-3 3-3-3Zm116 0 3 3-3 3-3-3Z"/><circle cx="74" cy="52" r="1.2"/></g>
+</svg>
