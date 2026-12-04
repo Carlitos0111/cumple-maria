@@ -21,7 +21,7 @@ El sobre también se puede abrir con Tab y Enter. Al tocar el sello se intenta r
 
 ## Publicar en GitHub Pages con autorización
 
-El MP3 está excluido en `.gitignore` mientras se confirma la autorización para distribuirlo. Cuando tengas esa autorización, quitá la línea `/assets/music/friends.mp3` de `.gitignore` antes de subir el archivo.
+El MP3 autorizado se incluye en el sitio como `assets/music/friends.mp3`.
 
 La configuración está preparada para el repositorio `Carlitos0111/cumple-maria`. Los metadatos de WhatsApp apuntan a la dirección prevista de GitHub Pages y a `assets/compartir.png`, una imagen del sobre cerrado.
 
